@@ -1,0 +1,109 @@
+:root {
+  color-scheme: dark;
+  --bg: #111318;
+  --panel: #181b22;
+  --panel-soft: #20242d;
+  --line: #30343d;
+  --text: #f2f0eb;
+  --muted: #a5a7ad;
+  --dim: #777b84;
+  --accent: #b9d5bd;
+  --accent-dark: #26372c;
+  --warm: #d7b98b;
+  --max: 780px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; }
+.topbar {
+  width: min(var(--max), calc(100% - 40px));
+  margin: 0 auto;
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+}
+.brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; font-size: 12px; font-weight: 800; letter-spacing: .16em; }
+.brand-mark, .footer-mark {
+  display: grid; place-items: center; width: 29px; height: 29px;
+  border: 1px solid #68756b; color: var(--accent); font-family: Georgia, serif; font-size: 17px;
+}
+.edition-label, .eyebrow { color: var(--muted); font-size: 10px; font-weight: 750; letter-spacing: .18em; }
+.page-shell { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+.hero { padding: 66px 0 34px; }
+.eyebrow { display: flex; align-items: center; gap: 9px; }
+.live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px #b9d5bd55; }
+h1, h2, h3, p { margin-top: 0; }
+.hero h1 { margin: 23px 0 15px; font-family: Georgia, "Times New Roman", serif; font-size: clamp(42px, 8vw, 68px); line-height: .99; letter-spacing: -.045em; font-weight: 500; }
+.hero h1 em { color: var(--accent); font-weight: 400; }
+.hero-copy { color: var(--muted); max-width: 480px; font-size: 15px; }
+.hero-rule { height: 1px; background: var(--line); margin: 32px 0 21px; }
+.topic-nav { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.topic-nav a { text-decoration: none; color: var(--muted); font-size: 12px; }
+.topic-nav a:hover { color: var(--text); }
+.topic-nav span { color: var(--accent); font-size: 10px; font-weight: 800; margin-right: 7px; }
+.readings { display: grid; gap: 25px; padding: 16px 0 55px; }
+.reading-card { background: var(--panel); border: 1px solid var(--line); border-radius: 15px; overflow: hidden; }
+.reading-head { padding: 30px 32px 25px; background: linear-gradient(135deg, #20252c, #181b22 70%); border-bottom: 1px solid var(--line); }
+.reading-number { color: var(--accent); font-size: 10px; font-weight: 800; letter-spacing: .19em; }
+.reading-title { margin: 13px 0 8px; font-family: Georgia, "Times New Roman", serif; font-weight: 500; font-size: clamp(28px, 5vw, 40px); line-height: 1.1; letter-spacing: -.025em; }
+.reading-subtitle { margin: 0; color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.reading-body { padding: 5px 32px 30px; }
+.section { padding: 27px 0 25px; border-bottom: 1px solid var(--line); }
+.section:last-child { border-bottom: 0; }
+.section-kicker { margin: 0 0 15px; color: var(--accent); font-size: 10px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+.section p { margin: 0 0 14px; color: #d4d3d0; font-size: 15px; line-height: 1.82; }
+.section p:last-child { margin-bottom: 0; }
+.key-statement { margin-top: 20px; padding: 17px 19px; border-left: 2px solid var(--accent); background: var(--panel-soft); color: #f5f2eb; font-family: Georgia, "Times New Roman", serif; font-size: 20px; line-height: 1.45; }
+.identity-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 11px; counter-reset: identity; }
+.identity-list li { counter-increment: identity; display: grid; grid-template-columns: 27px 1fr; gap: 8px; color: #deddd8; font-size: 14px; }
+.identity-list li::before { content: counter(identity, decimal-leading-zero); color: var(--dim); font-size: 10px; font-weight: 800; padding-top: 5px; }
+.rule-list { display: grid; gap: 17px; }
+.rule { padding-left: 15px; border-left: 1px solid #59665c; }
+.rule-line { color: var(--text); font-size: 14px; line-height: 1.65; }
+.rule-line strong { color: var(--accent); }
+.rule-explanation { margin: 5px 0 0 !important; color: var(--muted) !important; font-size: 13px !important; }
+.mission { margin-top: 26px; padding: 22px 23px; background: var(--accent-dark); border: 1px solid #405344; border-radius: 10px; }
+.mission-label { margin: 0 0 8px; color: var(--accent); font-size: 10px; font-weight: 850; letter-spacing: .18em; }
+.mission p { margin: 0; color: #f1f1e9; font-family: Georgia, "Times New Roman", serif; font-size: 20px; line-height: 1.5; }
+.footer { padding: 20px 0 35px; border-top: 1px solid var(--line); display: flex; align-items: center; gap: 12px; }
+.footer-mark { width: 27px; height: 27px; font-size: 11px; font-family: inherit; font-weight: 800; }
+.footer p { margin: 0; color: var(--dim); font-size: 9px; font-weight: 800; letter-spacing: .14em; }
+.footer-date { margin-left: auto; color: var(--dim); font-size: 10px; }
+.loading-state, .error-state { padding: 35px; color: var(--muted); text-align: center; border: 1px dashed var(--line); border-radius: 12px; }
+@media (max-width: 600px) {
+  .topbar, .page-shell { width: min(100% - 28px, var(--max)); }
+  .topbar { min-height: 60px; }
+  .brand { font-size: 10px; letter-spacing: .12em; }
+  .edition-label { font-size: 9px; }
+  .hero { padding: 48px 0 27px; }
+  .hero-copy { font-size: 14px; }
+  .topic-nav { gap: 10px 16px; }
+  .topic-nav a { font-size: 11px; }
+  .reading-head { padding: 24px 21px 20px; }
+  .reading-body { padding: 2px 21px 22px; }
+  .section { padding: 23px 0; }
+  .section p { font-size: 14px; line-height: 1.78; }
+  .key-statement { font-size: 18px; padding: 15px 16px; }
+  .mission { padding: 19px; }
+  .mission p { font-size: 18px; }
+  .footer p { font-size: 8px; letter-spacing: .09em; }
+}
+@media print {
+  :root { color-scheme: light; --bg: white; --panel: white; --text: #111; --muted: #555; --line: #ddd; }
+  body { background: white; color: #111; }
+  .topbar, .topic-nav, .footer { display: none; }
+  .page-shell { width: 100%; }
+  .reading-card { break-inside: avoid; border: 1px solid #ddd; }
+  .section p, .identity-list li, .rule-line, .mission p { color: #222 !important; }
+}

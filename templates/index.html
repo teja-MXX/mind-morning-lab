@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111318">
+  <meta name="description" content="A daily edition of Morning Mind Lab: deliberate behaviour, stronger habits and focused work.">
+  <title>Morning Mind Lab</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Morning Mind Lab home">
+      <span class="brand-mark">M</span>
+      <span>MORNING MIND LAB</span>
+    </a>
+    <span class="edition-label">DAILY EDITION</span>
+  </header>
+
+  <main class="page-shell">
+    <section class="hero" aria-labelledby="edition-title">
+      <div class="eyebrow"><span class="live-dot"></span><span id="edition-date">TODAY'S EDITION</span></div>
+      <h1 id="edition-title">A little more deliberate.<br><em>Every single day.</em></h1>
+      <p class="hero-copy">Three separate readings. Three areas of life. One deliberate step forward.</p>
+      <div class="hero-rule"></div>
+      <nav class="topic-nav" aria-label="Jump to a reading">
+        <a href="#reading-0"><span>01</span> Fitness &amp; food</a>
+        <a href="#reading-1"><span>02</span> Procrastination</a>
+        <a href="#reading-2"><span>03</span> Attention</a>
+      </nav>
+    </section>
+
+    <div id="readings" class="readings" aria-live="polite">
+      <div class="loading-state">Loading today's readings…</div>
+    </div>
+
+    <footer class="footer">
+      <span class="footer-mark">MML</span>
+      <p>ONE DAY. ONE DELIBERATE IMPROVEMENT.</p>
+      <span id="footer-date" class="footer-date"></span>
+    </footer>
+  </main>
+</body>
+</html>
