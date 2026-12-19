@@ -548,8 +548,7 @@ Do not change the JSON structure.
 Do not add a greeting, introduction, combined conclusion or explanation of the writing process.
 
 Return ONLY valid JSON matching the supplied schema.
-"""
-.strip()
+""".strip()
 
 
 def load_history() -> dict:
