@@ -2,7 +2,7 @@ name: Morning Mind Lab
 
 on:
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "10 6 * * *"
       timezone: "Asia/Kolkata"
   workflow_dispatch:
 
